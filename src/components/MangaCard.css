@@ -1,0 +1,59 @@
+.card {
+  background-color: var(--card-color);
+  border-radius: 16px;
+  padding: 16px;
+  transition: transform 0.1s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  opacity: 0.9;
+  transform-style: preserve-3d;
+  width: 220px; 
+  border: 3px solid transparent;
+
+}
+
+.card.dropado {
+  border: 3px solid #111; 
+}
+
+.card.completo {
+
+    border: 3px solid #14532d;
+}
+
+.card.lendo {
+    border: 3px solid #75360c;
+}
+
+.card.dropado:hover {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.card.completo:hover {
+  box-shadow: 0 0 20px rgba(20, 83, 45, 0.6);
+}
+
+.card.lendo:hover {
+  box-shadow: 0 0 20px rgba(180, 83, 9, 0.6);
+}
+
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.card:hover {
+  opacity: 1;
+  transform: translateY(15px) scale(1.08) rotateX(6deg) rotateY(-6deg);
+  box-shadow: 0 35px 80px rgba(0, 0, 0, 0.6);
+}
+
+.card h3 {
+  margin: 8px 0;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 8px;
+}
